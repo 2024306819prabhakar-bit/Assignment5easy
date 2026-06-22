@@ -1,0 +1,308 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html , body {
+    height:100%;
+     width: 100%;
+    }
+nav {
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+   position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 20px 30px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.nav1{
+ margin-left: 25px;
+}
+.nav1 p{
+    font-size: 40px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.nav2 {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+        
+}
+.nav2 h3{
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    margin-right: 30px ;
+}
+.nav2 h3 button{
+    font-size: 20px;
+}
+.img2{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    
+}
+.img2 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center ;
+}
+.center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    flex-direction: column;
+}
+.center h1{
+    font-size: 100px;
+} 
+#id1{
+    position: relative;
+    height: 100vh;
+}
+.center h3{
+    font-size: 30px;
+}
+.content {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.content h2{
+    font-size: 40px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+/*
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-direction: row;
+    position: relative;
+    top: 40px;
+    
+
+}
+.card1{
+    height: 300px;
+    width: 400px;
+ 
+}
+.card1 img{
+    height: 50%;
+    width: 100%;
+object-fit: cover;
+display: block;
+}
+.card1 p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    top:40px;
+    left: 15px;
+
+}
+.card2{
+    height: 300px;
+    width: 400px;
+ 
+}
+.card2 img{
+    height: 50%;
+    width: 100%;
+object-fit: cover;
+display: block;
+}
+.card3{
+    height: 300px;
+    width: 400px;
+ 
+}
+.card3 img{
+    height: 50%;
+    width: 100%;
+object-fit: cover;
+display: block;
+}
+*/
+#id2{
+    background:#f5f7f6;
+    padding: 80px 50px;
+}
+
+.content{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.content h2{
+    font-size:60px;
+    font-weight:700;
+}
+
+.heading-line{
+    width:100px;
+    height:5px;
+    background:black;
+    margin:20px auto 60px auto;
+}
+
+.card{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.card-item{
+    width:380px;
+    background:white;
+    box-shadow:0 25px 35px rgba(0,0,0,0.25);
+}
+
+.card-item img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    display:block;
+}
+
+.card-content{
+    height:260px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+
+.small-line{
+    width:50px;
+    height:4px;
+    background:black;
+    margin-bottom:25px;
+       margin:20px auto 60px auto;
+
+}
+
+.card-content p{
+    font-size:18px;
+    line-height:1.8;
+   margin-left: 25px;
+}
+#id3{
+    background-color:#ffffff;
+    padding: 80px 50px;
+    height: 100%;
+}
+.container {
+    display: flex;
+    height: 100px;
+    gap: 40px;
+}
+.left{
+    flex:1;
+    background-color:#ffffff;
+    height:650px;
+
+}
+.left img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center ;
+}
+.right{
+    flex:1;
+    background-color:#ffffff;
+    height:400px;
+    position: relative;
+    top: 120px;
+}
+.right-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.right-conetnt h2{
+    font-size: 60px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.small-line1{
+      width:60px;
+    height:4px;
+    background:black;
+    
+       margin:0px auto 60px auto;
+}
+.para p{
+    font-size: 15px;
+    font-weight: 650;
+    line-height: 1.2;
+    margin-left: 20px;
+    
+}
+#id4{
+      background-color:#f5f7f6;
+    padding: 80px 50px;
+    height: 100%;
+
+}  
+.bottom-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap:10px;
+}
+.bottom-content h1 {
+    font-size: 30px;
+    font-weight: bold;
+
+}
+.bottom-content p {
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+
+}
+.email-btn{
+    padding:15px 120px 15px 20px;
+    border:1px solid black;
+    background:white;
+    font-size:16px;
+    text-align:left;
+    border-radius: 50px;
+}
+.bottom-content button{
+    border:1px solid black;
+padding:10px 60px 10px 10px;
+
+}
